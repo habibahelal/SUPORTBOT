@@ -166,7 +166,15 @@ All test cases pass successfully.
 
 ---
 
-## 7. Requirement Coverage
+## 7. Demo
+
+Video demonstration of the system:
+
+Link: https://drive.google.com/drive/folders/168BsRfL06Y6SIURj2FU3Vomxrtc4Mbs6?usp=sharing
+
+---
+
+## 8. Requirement Coverage
 
 | Requirement | Implementation |
 |------------|---------------|
@@ -183,6 +191,7 @@ All test cases pass successfully.
 
 ---
 
-## 8. Conclusion
+## 9. Conclusion
 
 SupportBot successfully implements a complete rule-based troubleshooting system. It uses structured rules, logical reasoning, and modular design to simulate an expert support assistant.
+```
