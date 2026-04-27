@@ -194,4 +194,3 @@ Link: https://drive.google.com/drive/folders/168BsRfL06Y6SIURj2FU3Vomxrtc4Mbs6?u
 ## 9. Conclusion
 
 SupportBot successfully implements a complete rule-based troubleshooting system. It uses structured rules, logical reasoning, and modular design to simulate an expert support assistant.
-```
