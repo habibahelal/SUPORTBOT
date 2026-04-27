@@ -1,0 +1,456 @@
+[
+  {
+    "id": "NET-001",
+    "domain": "Internet & Networking",
+    "issue_type": "No Internet",
+    "conditions": ["router_on", "router_led_red", "restart_tried", "isp_contract_active"],
+    "conclusion": "ISP outage or WAN port fault",
+    "severity": "Critical",
+    "solution_steps": ["Check all devices.", "Check WAN cable.", "Restart router.", "Contact ISP."]
+  },
+  {
+    "id": "NET-002",
+    "domain": "Internet & Networking",
+    "issue_type": "Slow Wi-Fi",
+    "conditions": ["weak_signal", "many_devices_connected", "using_2_4ghz"],
+    "conclusion": "Wi-Fi channel congestion",
+    "severity": "Minor",
+    "solution_steps": ["Move closer to router.", "Disconnect unused devices.", "Switch to 5 GHz.", "Change Wi-Fi channel."]
+  },
+  {
+    "id": "NET-003",
+    "domain": "Internet & Networking",
+    "issue_type": "DNS Issue",
+    "conditions": ["internet_connected", "websites_not_loading", "ping_ip_works"],
+    "conclusion": "DNS resolution failure",
+    "severity": "Major",
+    "solution_steps": ["Change DNS to 8.8.8.8.", "Flush DNS cache.", "Restart browser."]
+  },
+  {
+    "id": "NET-004",
+    "domain": "Internet & Networking",
+    "issue_type": "VPN Failure",
+    "conditions": ["vpn_not_connecting", "internet_connected", "credentials_valid"],
+    "conclusion": "VPN server or protocol issue",
+    "severity": "Major",
+    "solution_steps": ["Try another VPN server.", "Change VPN protocol.", "Restart VPN app."]
+  },
+  {
+    "id": "NET-005",
+    "domain": "Internet & Networking",
+    "issue_type": "Wi-Fi Not Visible",
+    "conditions": ["router_on", "wifi_not_visible"],
+    "conclusion": "Wi-Fi broadcast disabled",
+    "severity": "Major",
+    "solution_steps": ["Check router Wi-Fi settings.", "Enable SSID broadcast.", "Restart router."]
+  },
+  {
+    "id": "NET-006",
+    "domain": "Internet & Networking",
+    "issue_type": "Limited Connectivity",
+    "conditions": ["connected_no_internet", "ip_starts_169"],
+    "conclusion": "DHCP failure",
+    "severity": "Major",
+    "solution_steps": ["Restart router.", "Renew IP address.", "Check DHCP settings."]
+  },
+  {
+    "id": "NET-007",
+    "domain": "Internet & Networking",
+    "issue_type": "Frequent Disconnects",
+    "conditions": ["wifi_disconnects_often", "weak_signal"],
+    "conclusion": "Unstable Wi-Fi signal",
+    "severity": "Minor",
+    "solution_steps": ["Move closer to router.", "Remove interference.", "Update router firmware."]
+  },
+  {
+    "id": "NET-008",
+    "domain": "Internet & Networking",
+    "issue_type": "Ethernet Not Working",
+    "conditions": ["ethernet_connected", "no_network_access"],
+    "conclusion": "Faulty cable or Ethernet port",
+    "severity": "Major",
+    "solution_steps": ["Try another Ethernet cable.", "Test another port.", "Update network driver."]
+  },
+  {
+    "id": "NET-009",
+    "domain": "Internet & Networking",
+    "issue_type": "High Ping",
+    "conditions": ["online_game_lag", "high_ping", "many_devices_connected"],
+    "conclusion": "Network bandwidth overload",
+    "severity": "Minor",
+    "solution_steps": ["Disconnect unused devices.", "Pause downloads.", "Use Ethernet connection."]
+  },
+  {
+    "id": "NET-010",
+    "domain": "Internet & Networking",
+    "issue_type": "Router Login Failure",
+    "conditions": ["router_page_not_opening", "connected_to_router"],
+    "conclusion": "Incorrect gateway address",
+    "severity": "Minor",
+    "solution_steps": ["Check default gateway.", "Use router IP address.", "Restart router."]
+  },
+
+  {
+    "id": "HW-001",
+    "domain": "Hardware",
+    "issue_type": "Laptop Boot Failure",
+    "conditions": ["black_screen", "power_led_on", "fans_spin", "no_post_beep"],
+    "conclusion": "RAM or GPU fault",
+    "severity": "Major",
+    "solution_steps": ["Power off laptop.", "Reseat RAM.", "Test external display.", "Visit technician."]
+  },
+  {
+    "id": "HW-002",
+    "domain": "Hardware",
+    "issue_type": "Overheating",
+    "conditions": ["device_hot", "fan_loud"],
+    "conclusion": "Dust buildup or poor ventilation",
+    "severity": "Major",
+    "solution_steps": ["Clean vents.", "Use cooling pad.", "Avoid blocking airflow."]
+  },
+  {
+    "id": "HW-003",
+    "domain": "Hardware",
+    "issue_type": "Printer Not Printing",
+    "conditions": ["printer_on", "print_job_stuck"],
+    "conclusion": "Printer queue error",
+    "severity": "Minor",
+    "solution_steps": ["Clear print queue.", "Restart printer.", "Reinstall printer driver."]
+  },
+  {
+    "id": "HW-004",
+    "domain": "Hardware",
+    "issue_type": "Monitor No Display",
+    "conditions": ["monitor_on", "no_display", "cable_connected"],
+    "conclusion": "Display input or cable issue",
+    "severity": "Major",
+    "solution_steps": ["Check input source.", "Try another cable.", "Test another monitor."]
+  },
+  {
+    "id": "HW-005",
+    "domain": "Hardware",
+    "issue_type": "Keyboard Not Working",
+    "conditions": ["keys_not_responding", "keyboard_connected"],
+    "conclusion": "Keyboard driver or hardware fault",
+    "severity": "Minor",
+    "solution_steps": ["Reconnect keyboard.", "Try another USB port.", "Update keyboard driver."]
+  },
+  {
+    "id": "HW-006",
+    "domain": "Hardware",
+    "issue_type": "Mouse Not Working",
+    "conditions": ["mouse_not_moving", "mouse_connected"],
+    "conclusion": "Mouse sensor or USB issue",
+    "severity": "Minor",
+    "solution_steps": ["Clean mouse sensor.", "Try another USB port.", "Replace batteries if wireless."]
+  },
+  {
+    "id": "HW-007",
+    "domain": "Hardware",
+    "issue_type": "Battery Not Charging",
+    "conditions": ["charger_connected", "battery_not_charging"],
+    "conclusion": "Charger or battery fault",
+    "severity": "Major",
+    "solution_steps": ["Try another charger.", "Check charging port.", "Run battery diagnostics."]
+  },
+  {
+    "id": "HW-008",
+    "domain": "Hardware",
+    "issue_type": "Strange Noise",
+    "conditions": ["clicking_noise", "from_hard_drive"],
+    "conclusion": "Possible hard drive failure",
+    "severity": "Critical",
+    "solution_steps": ["Back up data immediately.", "Stop using device heavily.", "Replace hard drive."]
+  },
+  {
+    "id": "HW-009",
+    "domain": "Hardware",
+    "issue_type": "USB Not Detected",
+    "conditions": ["usb_inserted", "device_not_detected"],
+    "conclusion": "USB port or driver issue",
+    "severity": "Minor",
+    "solution_steps": ["Try another port.", "Restart system.", "Update USB drivers."]
+  },
+  {
+    "id": "HW-010",
+    "domain": "Hardware",
+    "issue_type": "Laptop Random Shutdown",
+    "conditions": ["device_shuts_down", "device_hot"],
+    "conclusion": "Thermal shutdown",
+    "severity": "Major",
+    "solution_steps": ["Let device cool.", "Clean vents.", "Check fan operation."]
+  },
+
+  {
+    "id": "SW-001",
+    "domain": "Software & OS",
+    "issue_type": "App Crash",
+    "conditions": ["app_crashes_on_open"],
+    "conclusion": "Corrupted application files",
+    "severity": "Major",
+    "solution_steps": ["Restart app.", "Update app.", "Reinstall app."]
+  },
+  {
+    "id": "SW-002",
+    "domain": "Software & OS",
+    "issue_type": "Slow System",
+    "conditions": ["system_slow", "many_background_apps"],
+    "conclusion": "High resource usage",
+    "severity": "Minor",
+    "solution_steps": ["Close background apps.", "Restart device.", "Disable startup apps."]
+  },
+  {
+    "id": "SW-003",
+    "domain": "Software & OS",
+    "issue_type": "Update Failure",
+    "conditions": ["update_failed", "internet_connected"],
+    "conclusion": "Corrupted update cache",
+    "severity": "Major",
+    "solution_steps": ["Restart device.", "Clear update cache.", "Retry update."]
+  },
+  {
+    "id": "SW-004",
+    "domain": "Software & OS",
+    "issue_type": "Blue Screen",
+    "conditions": ["blue_screen", "recent_driver_update"],
+    "conclusion": "Driver conflict",
+    "severity": "Critical",
+    "solution_steps": ["Boot safe mode.", "Roll back driver.", "Run system repair."]
+  },
+  {
+    "id": "SW-005",
+    "domain": "Software & OS",
+    "issue_type": "Boot Loop",
+    "conditions": ["device_restarts_repeatedly", "os_not_loading"],
+    "conclusion": "Operating system boot corruption",
+    "severity": "Critical",
+    "solution_steps": ["Boot recovery mode.", "Run startup repair.", "Restore system backup."]
+  },
+  {
+    "id": "SW-006",
+    "domain": "Software & OS",
+    "issue_type": "Storage Full",
+    "conditions": ["low_storage_warning"],
+    "conclusion": "Insufficient disk space",
+    "severity": "Minor",
+    "solution_steps": ["Delete temporary files.", "Uninstall unused apps.", "Move files to external storage."]
+  },
+  {
+    "id": "SW-007",
+    "domain": "Software & OS",
+    "issue_type": "Malware Suspicion",
+    "conditions": ["popups_appearing", "system_slow"],
+    "conclusion": "Possible malware infection",
+    "severity": "Critical",
+    "solution_steps": ["Disconnect from internet.", "Run antivirus scan.", "Remove suspicious apps."]
+  },
+  {
+    "id": "SW-008",
+    "domain": "Software & OS",
+    "issue_type": "Sound Not Working",
+    "conditions": ["no_sound", "volume_up"],
+    "conclusion": "Audio driver or output device issue",
+    "severity": "Minor",
+    "solution_steps": ["Check output device.", "Restart audio service.", "Update audio driver."]
+  },
+  {
+    "id": "SW-009",
+    "domain": "Software & OS",
+    "issue_type": "File Not Opening",
+    "conditions": ["file_not_opening", "correct_app_installed"],
+    "conclusion": "File corruption",
+    "severity": "Minor",
+    "solution_steps": ["Try another copy.", "Repair file.", "Open with another app."]
+  },
+  {
+    "id": "SW-010",
+    "domain": "Software & OS",
+    "issue_type": "Permission Error",
+    "conditions": ["access_denied", "admin_required"],
+    "conclusion": "Insufficient user permissions",
+    "severity": "Minor",
+    "solution_steps": ["Run as administrator.", "Check file permissions.", "Contact admin."]
+  },
+
+  {
+    "id": "MOB-001",
+    "domain": "Mobile Devices",
+    "issue_type": "Battery Drain",
+    "conditions": ["battery_drains_fast", "many_background_apps"],
+    "conclusion": "Background apps draining battery",
+    "severity": "Minor",
+    "solution_steps": ["Close background apps.", "Lower brightness.", "Enable battery saver."]
+  },
+  {
+    "id": "MOB-002",
+    "domain": "Mobile Devices",
+    "issue_type": "No Signal",
+    "conditions": ["no_signal", "sim_inserted"],
+    "conclusion": "Carrier network or SIM issue",
+    "severity": "Critical",
+    "solution_steps": ["Toggle airplane mode.", "Restart phone.", "Reseat SIM card."]
+  },
+  {
+    "id": "MOB-003",
+    "domain": "Mobile Devices",
+    "issue_type": "App Not Installing",
+    "conditions": ["app_not_installing", "low_storage_warning"],
+    "conclusion": "Insufficient phone storage",
+    "severity": "Minor",
+    "solution_steps": ["Free storage.", "Clear app store cache.", "Retry installation."]
+  },
+  {
+    "id": "MOB-004",
+    "domain": "Mobile Devices",
+    "issue_type": "Phone Overheating",
+    "conditions": ["phone_hot", "charging_phone"],
+    "conclusion": "Charging heat or heavy background activity",
+    "severity": "Major",
+    "solution_steps": ["Stop charging temporarily.", "Close heavy apps.", "Remove phone case."]
+  },
+  {
+    "id": "MOB-005",
+    "domain": "Mobile Devices",
+    "issue_type": "Touchscreen Not Responding",
+    "conditions": ["touch_not_responding", "screen_on"],
+    "conclusion": "Touchscreen freeze or hardware issue",
+    "severity": "Major",
+    "solution_steps": ["Restart phone.", "Remove screen protector.", "Seek repair if unchanged."]
+  },
+  {
+    "id": "MOB-006",
+    "domain": "Mobile Devices",
+    "issue_type": "Camera Not Working",
+    "conditions": ["camera_black_screen", "app_permission_allowed"],
+    "conclusion": "Camera app or sensor issue",
+    "severity": "Minor",
+    "solution_steps": ["Restart camera app.", "Clear camera cache.", "Restart phone."]
+  },
+  {
+    "id": "MOB-007",
+    "domain": "Mobile Devices",
+    "issue_type": "Bluetooth Issue",
+    "conditions": ["bluetooth_not_pairing", "device_nearby"],
+    "conclusion": "Bluetooth pairing conflict",
+    "severity": "Minor",
+    "solution_steps": ["Forget device.", "Restart Bluetooth.", "Pair again."]
+  },
+  {
+    "id": "MOB-008",
+    "domain": "Mobile Devices",
+    "issue_type": "Mobile Data Not Working",
+    "conditions": ["mobile_data_on", "no_internet_mobile"],
+    "conclusion": "APN or carrier data issue",
+    "severity": "Major",
+    "solution_steps": ["Check APN settings.", "Toggle airplane mode.", "Contact carrier."]
+  },
+  {
+    "id": "MOB-009",
+    "domain": "Mobile Devices",
+    "issue_type": "Phone Storage Full",
+    "conditions": ["storage_full", "apps_crashing"],
+    "conclusion": "Storage shortage affecting apps",
+    "severity": "Major",
+    "solution_steps": ["Delete unused files.", "Clear cache.", "Move media to cloud."]
+  },
+  {
+    "id": "MOB-010",
+    "domain": "Mobile Devices",
+    "issue_type": "Slow Phone",
+    "conditions": ["phone_slow", "many_background_apps"],
+    "conclusion": "Low memory availability",
+    "severity": "Minor",
+    "solution_steps": ["Close background apps.", "Restart phone.", "Uninstall unused apps."]
+  },
+
+  {
+    "id": "ECOM-001",
+    "domain": "E-Commerce / Account",
+    "issue_type": "Payment Declined",
+    "conditions": ["card_valid", "balance_ok", "secure_3d_failed"],
+    "conclusion": "Bank 3D Secure block",
+    "severity": "Major",
+    "solution_steps": ["Retry payment.", "Approve bank verification.", "Use another card.", "Contact bank."]
+  },
+  {
+    "id": "ECOM-002",
+    "domain": "E-Commerce / Account",
+    "issue_type": "Login Failure",
+    "conditions": ["wrong_password"],
+    "conclusion": "Incorrect login credentials",
+    "severity": "Minor",
+    "solution_steps": ["Reset password.", "Check caps lock.", "Try again."]
+  },
+  {
+    "id": "ECOM-003",
+    "domain": "E-Commerce / Account",
+    "issue_type": "Account Locked",
+    "conditions": ["too_many_login_attempts", "account_locked"],
+    "conclusion": "Security lock due to failed attempts",
+    "severity": "Major",
+    "solution_steps": ["Wait before retrying.", "Reset password.", "Contact support."]
+  },
+  {
+    "id": "ECOM-004",
+    "domain": "E-Commerce / Account",
+    "issue_type": "Order Not Delivered",
+    "conditions": ["order_delayed", "tracking_not_updated"],
+    "conclusion": "Shipping delay",
+    "severity": "Minor",
+    "solution_steps": ["Check tracking.", "Wait 24 hours.", "Contact courier."]
+  },
+  {
+    "id": "ECOM-005",
+    "domain": "E-Commerce / Account",
+    "issue_type": "Refund Delay",
+    "conditions": ["refund_requested", "refund_not_received"],
+    "conclusion": "Refund processing delay",
+    "severity": "Minor",
+    "solution_steps": ["Check refund status.", "Wait bank processing time.", "Contact support."]
+  },
+  {
+    "id": "ECOM-006",
+    "domain": "E-Commerce / Account",
+    "issue_type": "Coupon Not Working",
+    "conditions": ["coupon_entered", "coupon_rejected"],
+    "conclusion": "Invalid or expired coupon",
+    "severity": "Minor",
+    "solution_steps": ["Check coupon expiry.", "Check minimum order value.", "Try another coupon."]
+  },
+  {
+    "id": "ECOM-007",
+    "domain": "E-Commerce / Account",
+    "issue_type": "Email Verification Failed",
+    "conditions": ["verification_email_not_received"],
+    "conclusion": "Email delivery or spam filtering issue",
+    "severity": "Minor",
+    "solution_steps": ["Check spam folder.", "Resend verification email.", "Try another email address."]
+  },
+  {
+    "id": "ECOM-008",
+    "domain": "E-Commerce / Account",
+    "issue_type": "Cart Error",
+    "conditions": ["item_in_cart", "checkout_not_loading"],
+    "conclusion": "Cart session error",
+    "severity": "Minor",
+    "solution_steps": ["Refresh page.", "Clear browser cache.", "Re-add item to cart."]
+  },
+  {
+    "id": "ECOM-009",
+    "domain": "E-Commerce / Account",
+    "issue_type": "Address Rejected",
+    "conditions": ["address_entered", "address_rejected"],
+    "conclusion": "Unsupported or invalid delivery address",
+    "severity": "Minor",
+    "solution_steps": ["Check address format.", "Add postal code.", "Choose supported area."]
+  },
+  {
+    "id": "ECOM-010",
+    "domain": "E-Commerce / Account",
+    "issue_type": "Duplicate Charge",
+    "conditions": ["charged_twice", "one_order_created"],
+    "conclusion": "Duplicate payment authorization",
+    "severity": "Major",
+    "solution_steps": ["Do not retry payment.", "Save transaction IDs.", "Contact payment support."]
+  }
+]
