@@ -186,9 +186,3 @@ All test cases pass successfully.
 ## 8. Conclusion
 
 SupportBot successfully implements a complete rule-based troubleshooting system. It uses structured rules, logical reasoning, and modular design to simulate an expert support assistant.
-
-The system is easy to extend and demonstrates key concepts of expert systems including inference, explanation, and decision support.
-```
-
-
-If something still looks weird after pasting, tell me what editor you’re using (VS Code, Notepad, etc.) and I’ll fix formatting for you instantly.
